@@ -1,5 +1,21 @@
-﻿aws-inventory-backend/function.zip
-aws-inventory-backend/dist/
+# Dependencies
+node_modules/
 aws-inventory-backend/node_modules/
+
+# Build / package artifacts
+aws-inventory-backend/function.zip
+aws-inventory-backend/dist/
+*.zip
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
+
+# OS / editor
 .DS_Store
 Thumbs.db
+*.swp
+.idea/
+.vscode/

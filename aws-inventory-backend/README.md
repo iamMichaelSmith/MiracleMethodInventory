@@ -18,9 +18,9 @@ Required Lambda environment:
 - `SES_FROM_EMAIL`
 - `SES_TO_EMAILS`
 
-Current secret:
+Secrets:
 
-- `miracle-method/maton-api-key` stores the Maton API key in AWS Secrets Manager
+- Store the Maton API key in AWS Secrets Manager and point `MATON_SECRET_ID` at that secret
 
 Packaging note:
 

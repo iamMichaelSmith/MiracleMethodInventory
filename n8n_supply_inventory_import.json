@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "Miracle method supply Inventory (import)",
   "nodes": [
     {
@@ -153,8 +153,8 @@
       "parameters": {
         "resource": "email",
         "operation": "send",
-        "fromEmail": "Blakmarigold@gmail.com",
-        "toEmail": "Blakmarigold@gmail.com",
+        "fromEmail": "YOUR_FROM_EMAIL@example.com",
+        "toEmail": "YOUR_OPS_INBOX@example.com",
         "subject": "LOW STOCK: {{$json['Item Name']}} ({{$json.item_id}})",
         "emailFormat": "text",
         "text": "Item {{$json['Item Name']}} ({{$json.item_id}}) is low. Current Quantity: {{$json.new_quantity}}. Threshold: 5. Used: {{$json.quantity_used}} by {{$json.technician}}. Notes: {{$json.notes_input}}"

@@ -28,8 +28,8 @@
       "parameters": {
         "resource": "email",
         "operation": "send",
-        "fromEmail": "Blakmarigold@gmail.com",
-        "toEmail": "Blakmarigold@gmail.com",
+        "fromEmail": "YOUR_FROM_EMAIL@example.com",
+        "toEmail": "YOUR_OPS_INBOX@example.com",
         "subject": "={{$json.email_subject}}",
         "emailFormat": "text",
         "text": "={{$json.email_text}}"
