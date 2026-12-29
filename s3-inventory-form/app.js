@@ -1,6 +1,6 @@
 const CHECKOUT_ENDPOINT_URL = "https://hprceyld1i.execute-api.us-east-1.amazonaws.com/prod/checkout";
 const INVENTORY_ENDPOINT_URL = "https://hprceyld1i.execute-api.us-east-1.amazonaws.com/prod/inventory";
-const EMAIL_FALLBACK_TO = "Blakmarigold@gmail.com";
+const EMAIL_FALLBACK_TO = "YOUR_OPS_INBOX@example.com";
 const inventoryById = new Map();
 let inventoryLoadFailed = false;
 
@@ -232,7 +232,7 @@ async function loadInventory() {
     });
     renderItems();
     updateSummary();
-  } catch (error) {
+  } catch (_error) {
     inventoryLoadFailed = true;
     renderItems();
     updateSummary();

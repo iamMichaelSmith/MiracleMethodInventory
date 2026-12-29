@@ -1,0 +1,17 @@
+{
+  "name": "miracle-method-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless inventory checkout automation for shop floor technicians",
+  "scripts": {
+    "lint": "eslint \"s3-inventory-form/**/*.js\" \"aws-inventory-backend/**/*.mjs\" \"scripts/**/*.mjs\"",
+    "test": "node --test scripts/smoke.test.mjs",
+    "smoke": "npm test"
+  },
+  "devDependencies": {
+    "eslint": "^9.22.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
